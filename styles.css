@@ -719,6 +719,12 @@ testimonals__description {
     width:50%;
 }
 
+.testimonial__img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
 .testimonial__details {
     margin-left: 24px;
 }
