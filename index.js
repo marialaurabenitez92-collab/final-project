@@ -1,4 +1,4 @@
-console log ('sadndsf')
+console.log('sadndsf');
 
 
 function openMenu() {
