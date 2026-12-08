@@ -129,13 +129,24 @@ button {
     padding: 96px 0;
 }
 
+header {
+  position: relative;
+}
+
 .header {
     font-size: 48px;
 }
 
 header .row {
     display: flex;
+    align-items: center;
     justify-content:space-between;
+}
+
+h1 {
+  font-size: 48px;
+  color: #1a202c;
+  line-height: 1.25;
 }
 
 .header__description {
@@ -144,6 +155,7 @@ header .row {
 
 .header__description--para {
     margin: 32px 0;
+    text-align: left;
 }
 
 .header__email {
@@ -237,7 +249,7 @@ img {
     letter-spacing: 1.6px;
     font-weight:700;
     text-transform: uppercase;
-    text-align: center;
+    text-align: left;
 }
 
 #features .section__title,
@@ -294,7 +306,7 @@ img {
     line-height: 1.5;
     margin: 16px 0;
     letter-spacing: 0.025em;
-    text-align: center;
+    text-align: left;
 }
 
 .section__para {
@@ -302,7 +314,7 @@ img {
     font-weight:500;
     color:7c8bal;
     line-height: 1.625;
-    text-align: center;
+    text-align: left;
 }
 
 #features .section__para {
@@ -433,6 +445,7 @@ img {
 }
 
 #values .row {
+    padding: 200px 0;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -445,10 +458,11 @@ img {
 }
 
 .values__list {
-    display:flex;
+    margin-left: 0px;
+    margin-right: 0px;
+    display: flex;
+    max-width: none;
     flex-direction: row;
-    align-items: center;
-    justify-content: center;
 }
 
 .values__description, .values__img {
@@ -478,7 +492,13 @@ img {
     }
 
     .value:nth-of-type(1) {
-        margin-right: 32px;
+      margin-top: 32px;
+      margin-right: 32px;
+    }
+
+
+    .value:nth-of-type(2) {
+      margin-top: 32px;
     }
 
     .value_title {
@@ -493,6 +513,16 @@ img {
         align-items: center;
         width: 36px;
         height: 36px;
+    }
+
+    .value:nth-child(1)
+     .value__img--wrapper {
+      background-color: #9ae6b4;
+    }
+
+    .value:nth-child(2)
+    .value__img--wrapper {
+      background-color: #feb2b2;
     }
 
     .value__img {
@@ -854,7 +884,7 @@ testimonals__description {
 }
 
 .start__title,
-    .start_-buttons {
+.start___buttons {
         width: 50%;
     }
 
@@ -879,15 +909,21 @@ testimonals__description {
     .start__button:nth-child(1) {
         background: #f56565;
         box-shadow: rgbs(0,0,0,0) 0px 0px 0px 0px, rgba(0, 0, 0, 0)0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0,0,0,0.05) 0px 4px 6px -2px;
+        margin-right:32px;
+        transition: all 300ms ease;
     }
 
     .start__button:nth-child(2) {
         border: 1 px solid rgb(160, 174, 192);
         transition: all 300ms ease;
-       margin-left: 30px;
+    }
+
+    .start__button:nth-child(2) {
+      margin-top: 3px;
     }
 
     footer {
+      padding: 96px 32px;
         background-color: rgb(100, 21, 255);
         margin-bottom: -32px;
         position: relative;
@@ -1176,6 +1212,13 @@ testimonals__description {
 }
 
 @media (max-width: 768px) {
+
+  .nav__row {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+
   .features {
     justify-content: center;
   }
