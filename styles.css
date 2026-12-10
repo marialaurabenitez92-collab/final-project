@@ -147,6 +147,7 @@ h1 {
   font-size: 48px;
   color: #1a202c;
   line-height: 1.25;
+  text-align: left;
 }
 
 .header__description {
@@ -501,7 +502,7 @@ img {
       margin-top: 32px;
     }
 
-    .value_title {
+    .value__title {
         display: flex;
         align-items: center;
     }
