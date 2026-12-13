@@ -107,6 +107,24 @@ button {
     align-items: center;
 }
 
+.menu__link {
+  color: #1a202c;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 8px 0;
+  padding-bottom: 2px solid transparent;
+  text-decoration: none;
+}
+
+.menu__link--primary {
+  color: #f7fafc;
+  padding: 12px 32px;
+  background: #6415ff;
+  border-radius: 500px;
+  border: none;
+}
+
 .menu {
     position: fixed;
     top: 0;
